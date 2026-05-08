@@ -10,9 +10,9 @@ const config: Config = {
   // favicon: 'img/favicon.ico', // TODO: Adicionar favicon customizado
 
   // Configurações de produção
-  url: 'https://anderson-ufrj.github.io',
+  url: 'https://anderson-ntlabs.github.io',
   baseUrl: '/cidadao.ai-technical-docs/',
-  organizationName: 'anderson-ufrj',
+  organizationName: 'anderson-ntlabs',
   projectName: 'cidadao.ai-technical-docs',
   deploymentBranch: 'gh-pages',
   trailingSlash: false,
@@ -44,7 +44,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/anderson-ufrj/cidadao.ai-technical-docs/tree/main/docs/',
+          editUrl: 'https://github.com/anderson-ntlabs/cidadao.ai-technical-docs/tree/main/docs/',
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
           showLastUpdateAuthor: true,
@@ -58,7 +58,7 @@ const config: Config = {
             type: 'all',
             copyright: `Copyright © ${new Date().getFullYear()} Anderson Henrique da Silva`,
           },
-          editUrl: 'https://github.com/anderson-ufrj/cidadao.ai-technical-docs/tree/main/docs/',
+          editUrl: 'https://github.com/anderson-ntlabs/cidadao.ai-technical-docs/tree/main/docs/',
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },
@@ -118,7 +118,7 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: 'https://github.com/anderson-ufrj/cidadao.ai-technical-docs',
+          href: 'https://github.com/anderson-ntlabs/cidadao.ai-technical-docs',
           label: '⚡ GitHub',
           position: 'right',
         },
@@ -185,11 +185,11 @@ const config: Config = {
             },
             {
               label: 'GitHub Backend',
-              href: 'https://github.com/anderson-ufrj/cidadao.ai-backend',
+              href: 'https://github.com/anderson-ntlabs/cidadao.ai-backend',
             },
             {
               label: 'GitHub Frontend',
-              href: 'https://github.com/anderson-ufrj/cidadao.ai-frontend',
+              href: 'https://github.com/anderson-ntlabs/cidadao.ai-frontend',
             },
             {
               label: 'Hugging Face',
@@ -202,11 +202,11 @@ const config: Config = {
           items: [
             {
               label: 'Issues GitHub',
-              href: 'https://github.com/anderson-ufrj/cidadao.ai-backend/issues',
+              href: 'https://github.com/anderson-ntlabs/cidadao.ai-backend/issues',
             },
             {
               label: 'Discussões',
-              href: 'https://github.com/anderson-ufrj/cidadao.ai-backend/discussions',
+              href: 'https://github.com/anderson-ntlabs/cidadao.ai-backend/discussions',
             },
             {
               label: 'LinkedIn',
@@ -251,7 +251,7 @@ const config: Config = {
     // Anúncios (opcional)
     announcementBar: {
       id: 'alpha_version',
-      content: '🚧 <strong>Documentação em construção</strong> — Esta é uma versão alpha. Contribua no <a target="_blank" rel="noopener noreferrer" href="https://github.com/anderson-ufrj/cidadao.ai-backend">GitHub</a>!',
+      content: '🚧 <strong>Documentação em construção</strong> — Esta é uma versão alpha. Contribua no <a target="_blank" rel="noopener noreferrer" href="https://github.com/anderson-ntlabs/cidadao.ai-backend">GitHub</a>!',
       backgroundColor: '#ffeaa7',
       textColor: '#2d3436',
       isCloseable: true,

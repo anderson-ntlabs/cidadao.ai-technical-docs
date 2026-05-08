@@ -183,7 +183,7 @@ CMD uvicorn src.api.app:app --host 0.0.0.0 --port ${PORT:-8000}
 
 ```bash
 # 1. Clonar repositório
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend
 
 # 2. Configurar ambiente
@@ -265,7 +265,7 @@ docker-compose --version
 **2. Configure Environment**:
 ```bash
 # Clonar repositório
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend
 
 # Criar .env

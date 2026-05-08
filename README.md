@@ -34,7 +34,7 @@ Esta documentação foi **completamente refatorada** usando **Docusaurus v3** pa
 
 ```bash
 # Clone o repositório principal
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend/docs_new
 
 # Instale dependências
@@ -286,7 +286,7 @@ jobs:
 
 | Ambiente | URL | Branch | Status |
 |----------|-----|--------|--------|
-| **Production** | https://anderson-ufrj.github.io/cidadao.ai-docs/ | `main` | 🟢 |
+| **Production** | https://anderson-ntlabs.github.io/cidadao.ai-docs/ | `main` | 🟢 |
 | **Staging** | https://staging-docs.cidadao.ai | `develop` | 🟡 |
 | **Preview** | Netlify Deploy Previews | PRs | 🔵 |
 
@@ -412,8 +412,8 @@ Este projeto está licenciado sob **MIT License**. Veja o arquivo [LICENSE](../L
 ## 📞 Suporte
 
 - 📧 **Email**: [andersonhs27@gmail.com](mailto:andersonhs27@gmail.com)
-- 🔗 **GitHub**: [Issues](https://github.com/anderson-ufrj/cidadao.ai-backend/issues)
-- 💬 **Discussões**: [GitHub Discussions](https://github.com/anderson-ufrj/cidadao.ai-backend/discussions)
+- 🔗 **GitHub**: [Issues](https://github.com/anderson-ntlabs/cidadao.ai-backend/issues)
+- 💬 **Discussões**: [GitHub Discussions](https://github.com/anderson-ntlabs/cidadao.ai-backend/discussions)
 - 🌐 **Website**: [cidadao-ai-frontend.vercel.app](https://cidadao-ai-frontend.vercel.app)
 
 ---

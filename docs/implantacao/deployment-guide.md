@@ -44,7 +44,7 @@ OS: Ubuntu 20.04+ ou equivalente
 
 ```bash
 # Clone o repositório
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend
 
 # Build da imagem
@@ -592,7 +592,7 @@ sudo usermod -aG sudo cidadao
 su - cidadao
 
 # Clone repositório
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend
 
 # Criar virtualenv

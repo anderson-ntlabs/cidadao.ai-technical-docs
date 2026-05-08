@@ -19,7 +19,7 @@ Guia para configurar e executar o Cidadão.AI Backend em sua máquina local.
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/anderson-ufrj/cidadao.ai-backend.git
+git clone https://github.com/anderson-ntlabs/cidadao.ai-backend.git
 cd cidadao.ai-backend
 ```
 

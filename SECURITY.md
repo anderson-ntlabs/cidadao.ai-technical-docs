@@ -143,7 +143,7 @@ graph TD
 ### Security Team
 - **Primary Contact**: security@cidadao.ai
 - **Backup Contact**: andersonhs27@gmail.com
-- **GitHub Repository**: https://github.com/anderson-ufrj/cidadao.ai-technical-docs
+- **GitHub Repository**: https://github.com/anderson-ntlabs/cidadao.ai-technical-docs
 - **Response SLA**: 48 hours for security issues
 
 ### Non-Security Issues

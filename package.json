@@ -56,13 +56,13 @@
   ],
   "author": "Anderson Henrique da Silva <andersonhs27@gmail.com>",
   "license": "MIT",
-  "homepage": "https://github.com/anderson-ufrj/cidadao.ai-backend",
+  "homepage": "https://github.com/anderson-ntlabs/cidadao.ai-backend",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anderson-ufrj/cidadao.ai-backend.git",
+    "url": "https://github.com/anderson-ntlabs/cidadao.ai-backend.git",
     "directory": "docs_new"
   },
   "bugs": {
-    "url": "https://github.com/anderson-ufrj/cidadao.ai-backend/issues"
+    "url": "https://github.com/anderson-ntlabs/cidadao.ai-backend/issues"
   }
 }

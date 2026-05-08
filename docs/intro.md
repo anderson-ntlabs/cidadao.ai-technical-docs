@@ -161,7 +161,7 @@ Este sistema multi-agente foi concebido com o propósito de **democratizar o ace
     <strong>Anderson Henrique da Silva</strong><br/>
     <em>Bacharelando em Ciência da Computação | Engenheiro de Sistemas de IA</em><br/>
     <div style={{marginTop: '0.5rem'}}>
-      <a href="https://github.com/anderson-ufrj" target="_blank">🔗 GitHub</a> | 
+      <a href="https://github.com/anderson-ntlabs" target="_blank">🔗 GitHub</a> | 
       <a href="https://huggingface.co/neural-thinker" target="_blank"> 🔗 Hugging Face</a> | 
       <a href="https://linkedin.com/in/anderson-h-silva95" target="_blank"> 🔗 LinkedIn</a>
     </div>

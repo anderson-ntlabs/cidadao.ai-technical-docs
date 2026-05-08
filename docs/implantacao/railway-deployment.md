@@ -143,7 +143,7 @@ sequenceDiagram
 
 1. **Dashboard → New Project**
 2. **"Deploy from GitHub repo"**
-3. Selecionar **`anderson-ufrj/cidadao.ai-backend`**
+3. Selecionar **`anderson-ntlabs/cidadao.ai-backend`**
 4. Railway detecta automaticamente:
    - Python 3.10
    - requirements.txt
@@ -820,8 +820,8 @@ railway rollback
 
 ### Cidadão.AI
 
-- 🎯 [Backend Repository](https://github.com/anderson-ufrj/cidadao.ai-backend)
-- 📚 [Technical Docs](https://anderson-ufrj.github.io/cidadao.ai-technical-docs/)
+- 🎯 [Backend Repository](https://github.com/anderson-ntlabs/cidadao.ai-backend)
+- 📚 [Technical Docs](https://anderson-ntlabs.github.io/cidadao.ai-technical-docs/)
 - 🚀 [API Production](https://cidadao-api-production.up.railway.app)
 - 📖 [Swagger Docs](https://cidadao-api-production.up.railway.app/docs)
 
@@ -834,7 +834,7 @@ railway rollback
 ---
 
 :::tip **Dúvidas ou Problemas?**
-Consulte os logs via `railway logs` ou abra uma issue no [repositório do backend](https://github.com/anderson-ufrj/cidadao.ai-backend/issues).
+Consulte os logs via `railway logs` ou abra uma issue no [repositório do backend](https://github.com/anderson-ntlabs/cidadao.ai-backend/issues).
 :::
 
 **Anterior:** [Guia de Deploy →](./deployment-guide.md)

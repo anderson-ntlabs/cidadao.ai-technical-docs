@@ -13,7 +13,7 @@ O frontend do Cidadão.AI é uma **Progressive Web App (PWA)** construída com *
 :::info Status
 Frontend está **82% completo** e **em produção** na Vercel desde outubro/2025.
 - **URL**: https://cidadao-ai-frontend.vercel.app
-- **Repository**: anderson-ufrj/cidadao.ai-frontend
+- **Repository**: anderson-ntlabs/cidadao.ai-frontend
 :::
 
 ## Stack Tecnológica
@@ -272,7 +272,7 @@ git push origin main
 
 Para documentação detalhada do frontend, consulte o repositório:
 
-**Repository**: https://github.com/anderson-ufrj/cidadao.ai-frontend
+**Repository**: https://github.com/anderson-ntlabs/cidadao.ai-frontend
 
 **Documentação Interna**:
 - `cidadao.ai-frontend/docs/01-getting-started/` - Setup

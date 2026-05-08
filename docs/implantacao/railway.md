@@ -136,7 +136,7 @@ RAILWAY_SERVICE_ID=<id>
 # Via Dashboard
 1. railway.app → New Project
 2. Deploy from GitHub repo
-3. Selecione: anderson-ufrj/cidadao.ai-backend
+3. Selecione: anderson-ntlabs/cidadao.ai-backend
 4. Branch: main
 5. Root directory: /
 ```

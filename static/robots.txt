@@ -11,7 +11,7 @@ Allow: /img/
 Allow: /assets/
 
 # URLs importantes para SEO
-Sitemap: https://anderson-ufrj.github.io/cidadao.ai-technical-docs/sitemap.xml
+Sitemap: https://anderson-ntlabs.github.io/cidadao.ai-technical-docs/sitemap.xml
 
 # Crawl delay para respeitar recursos do servidor
 Crawl-delay: 1
@@ -26,4 +26,4 @@ Disallow: /*.log$
 Allow: /manifest.json
 
 # Informações de contato para questões técnicas
-# Contact: https://github.com/anderson-ufrj/cidadao.ai-technical-docs/issues
+# Contact: https://github.com/anderson-ntlabs/cidadao.ai-technical-docs/issues

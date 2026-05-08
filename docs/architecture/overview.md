@@ -716,9 +716,9 @@ Para entender melhor a arquitetura:
 - ⚡ **Metrics**: [https://cidadao-api-production.up.railway.app/health/metrics](https://cidadao-api-production.up.railway.app/health/metrics)
 
 ### Repositórios GitHub
-- 🐙 **Backend**: [anderson-ufrj/cidadao.ai-backend](https://github.com/anderson-ufrj/cidadao.ai-backend)
-- ⚛️ **Frontend**: [anderson-ufrj/cidadao.ai-frontend](https://github.com/anderson-ufrj/cidadao.ai-frontend)
-- 📚 **Technical Docs**: [anderson-ufrj/cidadao.ai-technical-docs](https://github.com/anderson-ufrj/cidadao.ai-technical-docs)
+- 🐙 **Backend**: [anderson-ntlabs/cidadao.ai-backend](https://github.com/anderson-ntlabs/cidadao.ai-backend)
+- ⚛️ **Frontend**: [anderson-ntlabs/cidadao.ai-frontend](https://github.com/anderson-ntlabs/cidadao.ai-frontend)
+- 📚 **Technical Docs**: [anderson-ntlabs/cidadao.ai-technical-docs](https://github.com/anderson-ntlabs/cidadao.ai-technical-docs)
 
 ---
 

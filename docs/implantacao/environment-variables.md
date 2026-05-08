@@ -288,7 +288,7 @@ COMPOSE_PROJECT_NAME=cidadao-ai
 
 # Registry
 DOCKER_REGISTRY=ghcr.io
-DOCKER_IMAGE=ghcr.io/anderson-ufrj/cidadao-ai-backend
+DOCKER_IMAGE=ghcr.io/anderson-ntlabs/cidadao-ai-backend
 ```
 
 ### AWS
