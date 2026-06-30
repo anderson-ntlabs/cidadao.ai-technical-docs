@@ -74,9 +74,9 @@ REFRESH_TOKEN_EXPIRE_DAYS=7          # JWT refresh token (7 dias)
 ```bash
 LLM_PROVIDER=maritaca
 MARITACA_API_KEY=<sua-api-key>
-MARITACA_MODEL=sabia-3.1              # Recomendado (latest, best quality)
+MARITACA_MODEL=sabia-4              # Recomendado (latest, best quality)
 # ou
-MARITACA_MODEL=sabiazinho-3           # Alternativa (faster, good throughput)
+MARITACA_MODEL=sabiazinho-4           # Alternativa (faster, good throughput)
 ```
 
 **Opção 2: Anthropic Claude (Backup)**
@@ -267,7 +267,7 @@ SECRET_KEY=dev-general-secret-change-this
 # LLM
 LLM_PROVIDER=maritaca
 MARITACA_API_KEY=<sua-dev-key>
-MARITACA_MODEL=sabiazinho-3           # Faster for development
+MARITACA_MODEL=sabiazinho-4           # Faster for development
 
 # Database (local)
 DATABASE_URL=postgresql+asyncpg://cidadao:dev123@localhost:5432/cidadao_dev
@@ -300,7 +300,7 @@ SECRET_KEY=<staging-general-secret>
 # LLM
 LLM_PROVIDER=maritaca
 MARITACA_API_KEY=<staging-api-key>
-MARITACA_MODEL=sabia-3.1
+MARITACA_MODEL=sabia-4
 
 # Database (Supabase staging project)
 SUPABASE_URL=https://staging-project.supabase.co
@@ -337,7 +337,7 @@ API_SECRET_KEY=<production-api-secret-64-chars>
 # LLM (configurar ambos para auto-fallback)
 LLM_PROVIDER=maritaca
 MARITACA_API_KEY=<production-maritaca-key>
-MARITACA_MODEL=sabia-3.1
+MARITACA_MODEL=sabia-4
 ANTHROPIC_API_KEY=<production-claude-key>
 ANTHROPIC_MODEL=claude-sonnet-4-20250514
 
