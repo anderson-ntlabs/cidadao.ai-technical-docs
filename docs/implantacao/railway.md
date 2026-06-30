@@ -100,7 +100,7 @@ SUPABASE_SERVICE_ROLE_KEY=eyJhbGci...
 # LLM Provider (Maritaca recomendado para PT-BR)
 LLM_PROVIDER=maritaca
 MARITACA_API_KEY=<key>
-MARITACA_MODEL=sabia-3.1
+MARITACA_MODEL=sabia-4
 
 # OU provider backup
 LLM_PROVIDER=anthropic

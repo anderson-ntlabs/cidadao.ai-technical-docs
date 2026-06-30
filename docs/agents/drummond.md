@@ -34,7 +34,7 @@ Geração automática de **comunicações, alertas e notificações multi-canal*
 #### ✅ Neural Language Models
 
 **Integração**:
-- **Maritaca AI** (sabia-2, sabia-3) para português brasileiro
+- **Maritaca AI** (sabia-4, sabiazinho-4) para português brasileiro
 - **GPT models** como fallback
 - Geração contextualizada e natural
 
